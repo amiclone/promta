@@ -1,0 +1,43 @@
+.idea-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-section h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--secondary-color, #a78bfa);
+    margin-bottom: 0.5rem;
+    opacity: 0.8;
+}
+
+.main-objective {
+    font-size: 1.1rem;
+    min-height: 100px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.action-area {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.generate-btn {
+    width: 100%;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
